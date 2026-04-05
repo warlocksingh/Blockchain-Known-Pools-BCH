@@ -467,6 +467,14 @@
         "solopool.org":{
             "name" : "SoloPool",
             "link" : "https://solopool.org"
+        },
+        "HimPool.com":{
+            "name" : "HimPool",
+            "link" : "https://himpool.com"
+        },
+        "/HimPool/":{
+            "name" : "HimPool",
+            "link" : "https://himpool.com"
         }
     },
     "payout_addresses" : {
@@ -865,6 +873,14 @@
         "qrzf7nwy52j98rs5aped95ah3l42884wavaqp6vv4t" : {
             "name" : "Binance Pool",
             "link" : "https://pool.binance.com/"
+        },
+        "18jHVbBbim7Yjj1bBwdFgnJCLtzsH64TLx" : {
+            "name" : "HimPool",
+            "link" : "https://himpool.com"
+        },
+        "14TayjA4RTvLkzHLEu3yixRdqZtH9qmDBs" : {
+            "name" : "HimPool",
+            "link" : "https://himpool.com"
         }
     }
 }
